@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Generator tooling — kept out of the published icon repo
+icon_generator/
+
+# Secrets / env
+.env
+.env.*
+!.env.example
+
+# Logs / OS cruft
+*.log
+.DS_Store
+
+# NOTE: generated icon PNGs at the repo root are intentionally committed —
+# they are the deliverable hosted via raw.githubusercontent.com.
